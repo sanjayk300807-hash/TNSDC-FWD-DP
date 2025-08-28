@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjay Kumar Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* ===== Reset & Body ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #f5f5f5; color: #333; scroll-behavior: smooth; }
+
+    /* ===== Navbar ===== */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 2rem; background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav .logo { font-size: 1.5rem; font-weight: bold; color: #ff4b2b; }
+    nav ul { list-style: none; display: flex; }
+    nav ul li { margin-left: 2rem; }
+    nav ul li a { text-decoration: none; color: #333; transition: 0.3s; }
+    nav ul li a:hover { color: #ff4b2b; }
+
+    /* ===== Hero Section ===== */
+    .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(135deg, #6e8efb, #a777e3); color: #fff; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero h1 span { color: #ff4b2b; }
+    .hero p { font-size: 1.2rem; margin-bottom: 1.5rem; }
+    .hero .btn { padding: 0.8rem 1.5rem; background: #ff4b2b; color: #fff; border: none; border-radius: 25px; cursor: pointer; transition: 0.3s; text-decoration: none; }
+    .hero .btn:hover { background: #e03e1f; }
+
+    /* ===== Sections ===== */
+    section { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+    section h2 { font-size: 2rem; color: #333; margin-bottom: 2rem; text-align: center; }
+
+    /* ===== About ===== */
+    #about p { max-width: 700px; margin: 0 auto 2rem auto; text-align: center; }
+    .skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+    .skill { width: 200px; }
+    .skill h3 { margin-bottom: 0.5rem; text-align: center; }
+    .progress { background: #ddd; border-radius: 25px; overflow: hidden; height: 10px; }
+    .progress span { display: block; height: 10px; background: #ff4b2b; width: 0; }
+
+    /* ===== Projects ===== */
+    .project-cards { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
+    .card { background: #fff; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden; width: 300px; transition: transform 0.3s; cursor: pointer; }
+    .card:hover { transform: translateY(-10px); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card-content { padding: 1rem; }
+    .card-content h3 { margin-bottom: 0.5rem; }
+    .card-content p { font-size: 0.9rem; margin-bottom: 1rem; }
+    .card-content a { display: inline-block; padding: 0.5rem 1rem; background: #ff4b2b; color: #fff; border-radius: 20px; text-decoration: none; transition: 0.3s; }
+    .card-content a:hover { background: #e03e1f; }
+
+    /* ===== Contact ===== */
+    #contact form { max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+    #contact input, #contact textarea { padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+    #contact button { padding: 0.8rem; border: none; border-radius: 25px; background: #ff4b2b; color: #fff; font-size: 1rem; cursor: pointer; transition: 0.3s; }
+    #contact button:hover { background: #e03e1f; }
+
+    /* ===== Responsive ===== */
+    @media(max-width:768px){ .skills { flex-direction: column; align-items: center; } .project-cards { flex-direction: column; align-items: center; } }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Sanjay</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm <span>Sanjay Kumar</span></h1>
+    <p class="typed-text"></p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a 2nd-year BCA student passionate about web development and UI/UX design. I love creating modern and responsive websites with interactive UI.</p>
+    <div class="skills">
+      <div class="skill"><h3>HTML</h3><div class="progress"><span data-width="90%"></span></div></div>
+      <div class="skill"><h3>CSS</h3><div class="progress"><span data-width="85%"></span></div></div>
+      <div class="skill"><h3>JavaScript</h3><div class="progress"><span data-width="75%"></span></div></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-cards">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Project 1">
+        <div class="card-content">
+          <h3>Portfolio Website</h3>
+          <p>Responsive portfolio with modern UI using HTML, CSS, JS.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Project 2">
+        <div class="card-content">
+          <h3>Todo App</h3>
+          <p>Interactive To-do list with JavaScript functionalities.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script>
+    // Smooth Scroll
+    const links = document.querySelectorAll('nav ul li a');
+    for(const link of links){
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const href = link.getAttribute('href');
+        document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // Typed Text Animation
+    const typedText = document.querySelector('.typed-text');
+    const textArray = ["Web Developer.", "UI/UX Designer.", "JavaScript Enthusiast."];
+    let i=0, j=0;
+    let currentText = '';
+    let isDeleting=false;
+
+    function type(){
+      if(i >= textArray.length) i=0;
+      if(!isDeleting && j <= textArray[i].length){
+        currentText = textArray[i].substring(0,j++);
+        typedText.textContent = currentText;
+      } else if(isDeleting && j>=0){
+        currentText = textArray[i].substring(0,j--);
+        typedText.textContent = currentText;
+      }
+      if(j==textArray[i].length){ isDeleting=true; setTimeout(type,1000); return;}
+      if(j<0){ isDeleting=false; i++; setTimeout(type,200); return;}
+      setTimeout(type,150);
+    }
+    type();
+
+    // Animate Skill Bars
+    const skillBars = document.querySelectorAll('.progress span');
+    window.addEventListener('scroll', ()=>{
+      const aboutTop = document.querySelector('#about').offsetTop;
+      if(window.scrollY >= aboutTop - 300){
+        skillBars.forEach(bar => { bar.style.width = bar.getAttribute('data-width'); });
+      }
+    });
+  </script>
+
+</body>
+</html>
